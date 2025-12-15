@@ -136,4 +136,4 @@ Treating *Dharma* as a system-level constraint rather than a moral monologue
 reframes an ancient concept as an AI alignment problem, directly connecting
 narrative design with modern AI ethics.
 
-# For the demo, narrative invariants are intentionally abstracted to demonstrate the transformation pipeline. Source-specific extraction can be added via extended metadata or retrieval layers.
+ For the demo, narrative invariants are intentionally abstracted to demonstrate the transformation pipeline. Source-specific extraction can be added via extended metadata or retrieval layers.
