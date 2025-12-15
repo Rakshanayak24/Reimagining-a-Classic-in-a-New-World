@@ -15,7 +15,7 @@ I focused on:
 - Python 3.8+
 
 Check version:
-```bash
+
 python --version
 
 ```bash
@@ -38,4 +38,5 @@ Target world: AI-governed cyberpunk future
 - Final prompt for story generation
 
 All content is based on public-domain material and reimagined originally.
+
 Note: The system outputs the final structured prompt to keep the demo deterministic and easy to evaluate.
