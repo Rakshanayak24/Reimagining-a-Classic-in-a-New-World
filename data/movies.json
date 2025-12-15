@@ -1,0 +1,17 @@
+{
+  "ramayana": {
+    "themes": ["duty", "exile", "ethical power"],
+    "roles": {
+      "hero": "principled leader",
+      "antagonist": "unchecked power"
+    }
+  },
+  "hamlet": {
+    "themes": ["betrayal", "moral hesitation", "truth vs power"],
+    "roles": {
+      "hero": "conflicted truth-seeker",
+      "antagonist": "corrupt authority"
+    }
+  }
+}
+
